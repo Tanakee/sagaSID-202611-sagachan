@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/Users/tanakee/orca/projects/saga-chan/.archify/architecture-saga-lock-20261115-151804/candidate.json",
+    "sha256": "d96bcdbf4f85e502d10a905365cdcef1bd0dd23419e0b307c2f0c5b8d5f8af9a",
+    "bytes": 42919
+  },
+  "artifact": {
+    "path": "/Users/tanakee/orca/projects/saga-chan/.archify/architecture-saga-lock-20261115-151804/saga-lock.html",
+    "sha256": "84b5c7263f1a697f184969c4e57828ea7f0978684ae8f3ad0edb416cb272c278",
+    "bytes": 868597
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/Users/tanakee/orca/projects/saga-chan/.archify/architecture-saga-lock-20261115-151804/review-2/saga-lock.finalize.json",
+    "summaryReceipt": "/Users/tanakee/orca/projects/saga-chan/.archify/architecture-saga-lock-20261115-151804/review-2/saga-lock.finalize-summary.json",
+    "browserCheckReceipt": "/Users/tanakee/orca/projects/saga-chan/.archify/architecture-saga-lock-20261115-151804/review-2/saga-lock.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.2.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-15T06:18:09.154Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 2228,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

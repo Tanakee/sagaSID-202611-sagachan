@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "9b883375-75e5-4a35-964f-a7f30bceadaf",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/Users/tanakee/orca/projects/saga-chan/.archify/architecture-saga-lock-20261115-151804/candidate.json",
+  "output": "/Users/tanakee/orca/projects/saga-chan/.archify/architecture-saga-lock-20261115-151804/saga-lock.html",
+  "specification": {
+    "sha256": "d96bcdbf4f85e502d10a905365cdcef1bd0dd23419e0b307c2f0c5b8d5f8af9a",
+    "bytes": 42919
+  },
+  "artifact": {
+    "sha256": "84b5c7263f1a697f184969c4e57828ea7f0978684ae8f3ad0edb416cb272c278",
+    "bytes": 868597
+  }
+}

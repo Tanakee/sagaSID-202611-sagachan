@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "SAGA-LOCK",
+    "slug": "saga-lock",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0a0609",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "dev.sagalock.app",
+      "appleTeamId": "HTTR9BV5V6"
+    },
+    "android": {
+      "package": "dev.sagalock.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0609",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "./plugins/withoutPushEntitlement",
+      [
+        "expo-location",
+        {
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true,
+          "locationWhenInUsePermission": "佐賀ちゃんが、あなたが佐賀にいるかどうかを見守るために位置情報を使います。",
+          "locationAlwaysAndWhenInUsePermission": "アプリを閉じていても、福岡の県境に近づいたら佐賀ちゃんが通知できるように「常に許可」を選んでください。位置情報は端末の外へ送信しません。"
+        }
+      ],
+      "expo-notifications",
+      "expo-audio",
+      "@maplibre/maplibre-react-native",
+      "expo-asset"
+    ]
+  }
+}
